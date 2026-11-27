@@ -1,0 +1,19 @@
+# Dependências e arquivos gerados
+node_modules/
+dist/
+.expo/
+*.log
+*.apk
+*.aab
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+credentials.json
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
