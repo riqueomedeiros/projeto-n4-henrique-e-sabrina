@@ -5,9 +5,17 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "soundrate",
-    "plugins": ["expo-router"],
+    "plugins": [
+      "expo-router"
+    ],
     "android": {
       "package": "com.grupo.soundrate"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b666501b-f087-46ee-956e-4f2fc9f261e4"
+      }
     }
   }
 }
