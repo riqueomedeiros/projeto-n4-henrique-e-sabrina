@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "SoundRate",
+    "slug": "soundrate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "soundrate",
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.grupo.soundrate"
+    }
+  }
+}
